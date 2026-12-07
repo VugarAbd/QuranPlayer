@@ -1,13 +1,14 @@
-# Getting Started with Create React App
+# Quran Player
 
-This project was bootstrapped with [Create React App](https://github.com/facebook/create-react-app).
+Listen to the Quran: pick a reciter and a surah.
 
-## Available Scripts
+- React 18 + Vite
+- Reciters: mp3quran.net API v3, chapters: api.quran.com API v4
 
-In the project directory, you can run:
+```
+npm install
+npm run dev      # local development
+npm run build    # production build into dist/
+```
 
-### `npm start`
-
-Runs the app in the development mode.\
-Open [http://localhost:3000](http://localhost:3000) to view it in your browser.
-
+The previous Create React App version is saved under the git tag `old-version`.
